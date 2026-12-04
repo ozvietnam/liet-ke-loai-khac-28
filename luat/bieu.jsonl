@@ -1,0 +1,486 @@
+{"id": "bieu:28#1", "text": "Hóa chất vô cơ; các hợp chất vô cơ hoặc hữu cơ của kim loại quý, kim loại đất hiếm, các nguyên tố phóng xạ hoặc các chất đồng vị"}
+{"id": "bieu:2801#1", "text": "Flo, clo, brom và iot"}
+{"id": "bieu:280110#1", "text": "- Clo"}
+{"id": "bieu:28011000#1", "text": "- Clo"}
+{"id": "bieu:280120#1", "text": "- Iot"}
+{"id": "bieu:28012000#1", "text": "- Iot"}
+{"id": "bieu:280130#1", "text": "- Flo; brom"}
+{"id": "bieu:28013000#1", "text": "- Flo; brom"}
+{"id": "bieu:2802#1", "text": "Lưu huỳnh, thăng hoa hoặc kết tủa; lưu huỳnh dạng keo"}
+{"id": "bieu:280200#1", "text": "Lưu huỳnh, thăng hoa hoặc kết tủa; lưu huỳnh dạng keo"}
+{"id": "bieu:28020000#1", "text": "Lưu huỳnh, thăng hoa hoặc kết tủa; lưu huỳnh dạng keo"}
+{"id": "bieu:2803#1", "text": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)"}
+{"id": "bieu:280300#1", "text": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)"}
+{"id": "bieu:28030020#1", "text": "- Muội axetylen"}
+{"id": "bieu:2803004#1", "text": "- Muội carbon khác:"}
+{"id": "bieu:28030041#1", "text": "- - Loại sử dụng để sản xuất cao su (SEN)"}
+{"id": "bieu:28030049#1", "text": "- - Loại khác"}
+{"id": "bieu:28030090#1", "text": "- Loại khác"}
+{"id": "bieu:2804#1", "text": "Hydro, khí hiếm và các phi kim loại khác"}
+{"id": "bieu:280410#1", "text": "- Hydro"}
+{"id": "bieu:28041000#1", "text": "- Hydro"}
+{"id": "bieu:28042#1", "text": "- Khí hiếm:"}
+{"id": "bieu:280421#1", "text": "- - Argon"}
+{"id": "bieu:28042100#1", "text": "- - Argon"}
+{"id": "bieu:280429#1", "text": "- - Loại khác"}
+{"id": "bieu:28042900#1", "text": "- - Loại khác"}
+{"id": "bieu:280430#1", "text": "- Nitơ"}
+{"id": "bieu:28043000#1", "text": "- Nitơ"}
+{"id": "bieu:280440#1", "text": "- Oxy"}
+{"id": "bieu:28044000#1", "text": "- Oxy"}
+{"id": "bieu:280450#1", "text": "- Bo; telu"}
+{"id": "bieu:28045000#1", "text": "- Bo; telu"}
+{"id": "bieu:28046#1", "text": "- Silic:"}
+{"id": "bieu:280461#1", "text": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng"}
+{"id": "bieu:28046100#1", "text": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng"}
+{"id": "bieu:280469#1", "text": "- - Loại khác"}
+{"id": "bieu:28046900#1", "text": "- - Loại khác"}
+{"id": "bieu:280470#1", "text": "- Phospho"}
+{"id": "bieu:28047000#1", "text": "- Phospho"}
+{"id": "bieu:280480#1", "text": "- Arsen"}
+{"id": "bieu:28048000#1", "text": "- Arsen"}
+{"id": "bieu:280490#1", "text": "- Selen"}
+{"id": "bieu:28049000#1", "text": "- Selen"}
+{"id": "bieu:2805#1", "text": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân"}
+{"id": "bieu:28051#1", "text": "- Kim loại kiềm hoặc kim loại kiềm thổ:"}
+{"id": "bieu:280511#1", "text": "- - Natri"}
+{"id": "bieu:28051100#1", "text": "- - Natri"}
+{"id": "bieu:280512#1", "text": "- - Canxi"}
+{"id": "bieu:28051200#1", "text": "- - Canxi"}
+{"id": "bieu:280519#1", "text": "- - Loại khác"}
+{"id": "bieu:28051900#1", "text": "- - Loại khác"}
+{"id": "bieu:280530#1", "text": "- Kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau"}
+{"id": "bieu:28053000#1", "text": "- Kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau"}
+{"id": "bieu:280540#1", "text": "- Thủy ngân"}
+{"id": "bieu:28054000#1", "text": "- Thủy ngân"}
+{"id": "bieu:2806#1", "text": "Hydro clorua (axit hydrocloric); axit clorosulphuric"}
+{"id": "bieu:280610#1", "text": "- Hydro clorua (axit hydrocloric)"}
+{"id": "bieu:28061000#1", "text": "- Hydro clorua (axit hydrocloric)"}
+{"id": "bieu:280620#1", "text": "- Axit clorosulphuric"}
+{"id": "bieu:28062000#1", "text": "- Axit clorosulphuric"}
+{"id": "bieu:2807#1", "text": "Axit sulphuric; axit sulphuric bốc khói (oleum)"}
+{"id": "bieu:280700#1", "text": "Axit sulphuric; axit sulphuric bốc khói (oleum)"}
+{"id": "bieu:28070010#1", "text": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng"}
+{"id": "bieu:28070090#1", "text": "- Loại khác"}
+{"id": "bieu:2808#1", "text": "Axit nitric; axit sulphonitric."}
+{"id": "bieu:280800#1", "text": "Axit nitric; axit sulphonitric."}
+{"id": "bieu:28080000#1", "text": "Axit nitric; axit sulphonitric."}
+{"id": "bieu:2809#1", "text": "Diphospho pentaoxit; axit phosphoric; axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:280910#1", "text": "- Diphospho pentaoxit"}
+{"id": "bieu:28091000#1", "text": "- Diphospho pentaoxit"}
+{"id": "bieu:280920#1", "text": "- Axit phosphoric và axit polyphosphoric:"}
+{"id": "bieu:2809203#1", "text": "- - Loại dùng cho thực phẩm:"}
+{"id": "bieu:28092031#1", "text": "- - - Axit hypophosphoric (SEN)"}
+{"id": "bieu:28092032#1", "text": "- - - Axit phosphoric (SEN)"}
+{"id": "bieu:28092039#1", "text": "- - - Loại khác (SEN)"}
+{"id": "bieu:2809209#1", "text": "- - Loại khác:"}
+{"id": "bieu:28092091#1", "text": "- - - Axit hypophosphoric"}
+{"id": "bieu:28092092#1", "text": "- - - Axit phosphoric"}
+{"id": "bieu:28092099#1", "text": "- - - Loại khác"}
+{"id": "bieu:2810#1", "text": "Oxit bo; axit boric"}
+{"id": "bieu:281000#1", "text": "Oxit bo; axit boric"}
+{"id": "bieu:28100010#1", "text": "- Oxit bo"}
+{"id": "bieu:28100020#1", "text": "- Axit boric"}
+{"id": "bieu:2811#1", "text": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại"}
+{"id": "bieu:28111#1", "text": "- Axit vô cơ khác:"}
+{"id": "bieu:281111#1", "text": "- - Hydro florua (axit hydrofloric)"}
+{"id": "bieu:28111100#1", "text": "- - Hydro florua (axit hydrofloric)"}
+{"id": "bieu:281112#1", "text": "- - Hydro xyanua (axit hydroxyanic)"}
+{"id": "bieu:28111200#1", "text": "- - Hydro xyanua (axit hydroxyanic)"}
+{"id": "bieu:281119#1", "text": "- - Loại khác:"}
+{"id": "bieu:28111910#1", "text": "- - - Axit arsenic"}
+{"id": "bieu:28111920#1", "text": "- - - Axit aminosulphonic (axit sulphamic)"}
+{"id": "bieu:28111990#1", "text": "- - - Loại khác"}
+{"id": "bieu:28112#1", "text": "- Hợp chất vô cơ chứa oxy khác của phi kim loại:"}
+{"id": "bieu:281121#1", "text": "- - Carbon dioxit"}
+{"id": "bieu:28112100#1", "text": "- - Carbon dioxit"}
+{"id": "bieu:281122#1", "text": "- - Silic dioxit:"}
+{"id": "bieu:28112210#1", "text": "- - - Dạng bột"}
+{"id": "bieu:28112290#1", "text": "- - - Loại khác"}
+{"id": "bieu:281129#1", "text": "- - Loại khác:"}
+{"id": "bieu:28112910#1", "text": "- - - Diarsenic pentaoxit"}
+{"id": "bieu:28112920#1", "text": "- - - Dioxit lưu huỳnh"}
+{"id": "bieu:28112990#1", "text": "- - - Loại khác"}
+{"id": "bieu:2812#1", "text": "Halogenua và oxit halogenua của phi kim loại"}
+{"id": "bieu:28121#1", "text": "- Clorua và oxit clorua:"}
+{"id": "bieu:281211#1", "text": "- - Carbonyl diclorua (phosgene)"}
+{"id": "bieu:28121100#1", "text": "- - Carbonyl diclorua (phosgene)"}
+{"id": "bieu:281212#1", "text": "- - Phospho oxyclorua"}
+{"id": "bieu:28121200#1", "text": "- - Phospho oxyclorua"}
+{"id": "bieu:281213#1", "text": "- - Phospho triclorua"}
+{"id": "bieu:28121300#1", "text": "- - Phospho triclorua"}
+{"id": "bieu:281214#1", "text": "- - Phospho pentaclorua"}
+{"id": "bieu:28121400#1", "text": "- - Phospho pentaclorua"}
+{"id": "bieu:281215#1", "text": "- - Lưu huỳnh monoclorua"}
+{"id": "bieu:28121500#1", "text": "- - Lưu huỳnh monoclorua"}
+{"id": "bieu:281216#1", "text": "- - Lưu huỳnh diclorua"}
+{"id": "bieu:28121600#1", "text": "- - Lưu huỳnh diclorua"}
+{"id": "bieu:281217#1", "text": "- -Thionyl clorua"}
+{"id": "bieu:28121700#1", "text": "- -Thionyl clorua"}
+{"id": "bieu:281219#1", "text": "- - Loại khác"}
+{"id": "bieu:28121900#1", "text": "- - Loại khác"}
+{"id": "bieu:281290#1", "text": "- Loại khác"}
+{"id": "bieu:28129000#1", "text": "- Loại khác"}
+{"id": "bieu:2813#1", "text": "Sulphua của phi kim loại; phospho trisulphua thương phẩm"}
+{"id": "bieu:281310#1", "text": "- Carbon disulphua"}
+{"id": "bieu:28131000#1", "text": "- Carbon disulphua"}
+{"id": "bieu:281390#1", "text": "- Loại khác"}
+{"id": "bieu:28139000#1", "text": "- Loại khác"}
+{"id": "bieu:2814#1", "text": "Amoniac, dạng khan hoặc dạng dung dịch nước"}
+{"id": "bieu:281410#1", "text": "- Dạng khan"}
+{"id": "bieu:28141000#1", "text": "- Dạng khan"}
+{"id": "bieu:281420#1", "text": "- Dạng dung dịch nước"}
+{"id": "bieu:28142000#1", "text": "- Dạng dung dịch nước"}
+{"id": "bieu:2815#1", "text": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit"}
+{"id": "bieu:28151#1", "text": "- Natri hydroxit (xút ăn da):"}
+{"id": "bieu:281511#1", "text": "- - Dạng rắn"}
+{"id": "bieu:28151100#1", "text": "- - Dạng rắn"}
+{"id": "bieu:281512#1", "text": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)"}
+{"id": "bieu:28151200#1", "text": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)"}
+{"id": "bieu:281520#1", "text": "- Kali hydroxit (potash ăn da)"}
+{"id": "bieu:28152000#1", "text": "- Kali hydroxit (potash ăn da)"}
+{"id": "bieu:281530#1", "text": "- Natri hoặc kali peroxit"}
+{"id": "bieu:28153000#1", "text": "- Natri hoặc kali peroxit"}
+{"id": "bieu:2816#1", "text": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari"}
+{"id": "bieu:281610#1", "text": "- Magie hydroxit và magie peroxit"}
+{"id": "bieu:28161000#1", "text": "- Magie hydroxit và magie peroxit"}
+{"id": "bieu:281640#1", "text": "- Oxit, hydroxit và peroxit, của stronti hoặc bari"}
+{"id": "bieu:28164000#1", "text": "- Oxit, hydroxit và peroxit, của stronti hoặc bari"}
+{"id": "bieu:2817#1", "text": "Kẽm oxit; kẽm peroxit"}
+{"id": "bieu:281700#1", "text": "Kẽm oxit; kẽm peroxit"}
+{"id": "bieu:28170010#1", "text": "- Kẽm oxit"}
+{"id": "bieu:28170020#1", "text": "- Kẽm peroxit"}
+{"id": "bieu:2818#1", "text": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm"}
+{"id": "bieu:281810#1", "text": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:28181000#1", "text": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:281820#1", "text": "- Oxit nhôm, trừ corundum nhân tạo"}
+{"id": "bieu:28182000#1", "text": "- Oxit nhôm, trừ corundum nhân tạo"}
+{"id": "bieu:281830#1", "text": "- Nhôm hydroxit"}
+{"id": "bieu:28183000#1", "text": "- Nhôm hydroxit"}
+{"id": "bieu:2819#1", "text": "Crom oxit và hydroxit"}
+{"id": "bieu:281910#1", "text": "- Crom trioxit"}
+{"id": "bieu:28191000#1", "text": "- Crom trioxit"}
+{"id": "bieu:281990#1", "text": "- Loại khác"}
+{"id": "bieu:28199000#1", "text": "- Loại khác"}
+{"id": "bieu:2820#1", "text": "Mangan oxit"}
+{"id": "bieu:282010#1", "text": "- Mangan dioxit"}
+{"id": "bieu:28201000#1", "text": "- Mangan dioxit"}
+{"id": "bieu:282090#1", "text": "- Loại khác"}
+{"id": "bieu:28209000#1", "text": "- Loại khác"}
+{"id": "bieu:2821#1", "text": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng"}
+{"id": "bieu:282110#1", "text": "- Hydroxit và oxit sắt"}
+{"id": "bieu:28211000#1", "text": "- Hydroxit và oxit sắt"}
+{"id": "bieu:282120#1", "text": "- Chất màu từ đất"}
+{"id": "bieu:28212000#1", "text": "- Chất màu từ đất"}
+{"id": "bieu:2822#1", "text": "Coban oxit và hydroxit; coban oxit thương phẩm"}
+{"id": "bieu:282200#1", "text": "Coban oxit và hydroxit; coban oxit thương phẩm"}
+{"id": "bieu:28220000#1", "text": "Coban oxit và hydroxit; coban oxit thương phẩm"}
+{"id": "bieu:2823#1", "text": "Titan oxit"}
+{"id": "bieu:282300#1", "text": "Titan oxit"}
+{"id": "bieu:28230000#1", "text": "Titan oxit"}
+{"id": "bieu:2824#1", "text": "Chì oxit; chì đỏ và chì da cam"}
+{"id": "bieu:282410#1", "text": "- Chì monoxit (litharge, maxicot)"}
+{"id": "bieu:28241000#1", "text": "- Chì monoxit (litharge, maxicot)"}
+{"id": "bieu:282490#1", "text": "- Loại khác"}
+{"id": "bieu:28249000#1", "text": "- Loại khác"}
+{"id": "bieu:2825#1", "text": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác"}
+{"id": "bieu:282510#1", "text": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng"}
+{"id": "bieu:28251000#1", "text": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng"}
+{"id": "bieu:282520#1", "text": "- Hydroxit và oxit liti"}
+{"id": "bieu:28252000#1", "text": "- Hydroxit và oxit liti"}
+{"id": "bieu:282530#1", "text": "- Hydroxit và oxit vanađi"}
+{"id": "bieu:28253000#1", "text": "- Hydroxit và oxit vanađi"}
+{"id": "bieu:282540#1", "text": "- Hydroxit và oxit niken"}
+{"id": "bieu:28254000#1", "text": "- Hydroxit và oxit niken"}
+{"id": "bieu:282550#1", "text": "- Hydroxit và oxit đồng"}
+{"id": "bieu:28255000#1", "text": "- Hydroxit và oxit đồng"}
+{"id": "bieu:282560#1", "text": "- Germani oxit và zircon dioxit"}
+{"id": "bieu:28256000#1", "text": "- Germani oxit và zircon dioxit"}
+{"id": "bieu:282570#1", "text": "- Hydroxit và oxit molipđen"}
+{"id": "bieu:28257000#1", "text": "- Hydroxit và oxit molipđen"}
+{"id": "bieu:282580#1", "text": "- Antimon oxit"}
+{"id": "bieu:28258000#1", "text": "- Antimon oxit"}
+{"id": "bieu:282590#1", "text": "- Loại khác"}
+{"id": "bieu:28259000#1", "text": "- Loại khác"}
+{"id": "bieu:2826#1", "text": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác"}
+{"id": "bieu:28261#1", "text": "- Florua:"}
+{"id": "bieu:282612#1", "text": "- - Của nhôm"}
+{"id": "bieu:28261200#1", "text": "- - Của nhôm"}
+{"id": "bieu:282619#1", "text": "- - Loại khác"}
+{"id": "bieu:28261900#1", "text": "- - Loại khác"}
+{"id": "bieu:282630#1", "text": "- Natri hexafloroaluminat (cryolit tổng hợp)"}
+{"id": "bieu:28263000#1", "text": "- Natri hexafloroaluminat (cryolit tổng hợp)"}
+{"id": "bieu:282690#1", "text": "- Loại khác"}
+{"id": "bieu:28269000#1", "text": "- Loại khác"}
+{"id": "bieu:2827#1", "text": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit"}
+{"id": "bieu:282710#1", "text": "- Amoni clorua"}
+{"id": "bieu:28271000#1", "text": "- Amoni clorua"}
+{"id": "bieu:282720#1", "text": "- Canxi clorua:"}
+{"id": "bieu:28272010#1", "text": "- - Chứa từ 73% đến 80% tính theo trọng lượng"}
+{"id": "bieu:28272090#1", "text": "- - Loại khác"}
+{"id": "bieu:28273#1", "text": "- Clorua khác:"}
+{"id": "bieu:282731#1", "text": "- - Của magiê"}
+{"id": "bieu:28273100#1", "text": "- - Của magiê"}
+{"id": "bieu:282732#1", "text": "- - Của nhôm"}
+{"id": "bieu:28273200#1", "text": "- - Của nhôm"}
+{"id": "bieu:282735#1", "text": "- - Của niken"}
+{"id": "bieu:28273500#1", "text": "- - Của niken"}
+{"id": "bieu:282739#1", "text": "- - Loại khác:"}
+{"id": "bieu:28273910#1", "text": "- - - Của bari hoặc của coban"}
+{"id": "bieu:28273920#1", "text": "- - - Của sắt"}
+{"id": "bieu:28273930#1", "text": "- - - Của kẽm"}
+{"id": "bieu:28273990#1", "text": "- - - Loại khác"}
+{"id": "bieu:28274#1", "text": "- Clorua oxit và clorua hydroxit:"}
+{"id": "bieu:282741#1", "text": "- - Của đồng"}
+{"id": "bieu:28274100#1", "text": "- - Của đồng"}
+{"id": "bieu:282749#1", "text": "- - Loại khác"}
+{"id": "bieu:28274900#1", "text": "- - Loại khác"}
+{"id": "bieu:28275#1", "text": "- Bromua và oxit bromua:"}
+{"id": "bieu:282751#1", "text": "- - Natri bromua hoặc kali bromua"}
+{"id": "bieu:28275100#1", "text": "- - Natri bromua hoặc kali bromua"}
+{"id": "bieu:282759#1", "text": "- - Loại khác"}
+{"id": "bieu:28275900#1", "text": "- - Loại khác"}
+{"id": "bieu:282760#1", "text": "- Iođua và iođua oxit"}
+{"id": "bieu:28276000#1", "text": "- Iođua và iođua oxit"}
+{"id": "bieu:2828#1", "text": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit"}
+{"id": "bieu:282810#1", "text": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác"}
+{"id": "bieu:28281000#1", "text": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác"}
+{"id": "bieu:282890#1", "text": "- Loại khác:"}
+{"id": "bieu:28289010#1", "text": "- - Natri hypoclorit"}
+{"id": "bieu:28289090#1", "text": "- - Loại khác"}
+{"id": "bieu:2829#1", "text": "Clorat và perclorat; bromat và perbromat; iodat và periodat"}
+{"id": "bieu:28291#1", "text": "- Clorat:"}
+{"id": "bieu:282911#1", "text": "- - Của natri"}
+{"id": "bieu:28291100#1", "text": "- - Của natri"}
+{"id": "bieu:282919#1", "text": "- - Loại khác"}
+{"id": "bieu:28291900#1", "text": "- - Loại khác"}
+{"id": "bieu:282990#1", "text": "- Loại khác:"}
+{"id": "bieu:28299010#1", "text": "- - Natri perclorat"}
+{"id": "bieu:28299090#1", "text": "- - Loại khác"}
+{"id": "bieu:2830#1", "text": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:283010#1", "text": "- Natri sulphua"}
+{"id": "bieu:28301000#1", "text": "- Natri sulphua"}
+{"id": "bieu:283090#1", "text": "- Loại khác:"}
+{"id": "bieu:28309010#1", "text": "- - Sulphua cađimi hoặc sulphua kẽm"}
+{"id": "bieu:28309090#1", "text": "- - Loại khác"}
+{"id": "bieu:2831#1", "text": "Dithionit và sulphoxylat"}
+{"id": "bieu:283110#1", "text": "- Của natri"}
+{"id": "bieu:28311000#1", "text": "- Của natri"}
+{"id": "bieu:283190#1", "text": "- Loại khác"}
+{"id": "bieu:28319000#1", "text": "- Loại khác"}
+{"id": "bieu:2832#1", "text": "Sulphit; thiosulphat"}
+{"id": "bieu:283210#1", "text": "- Natri sulphit"}
+{"id": "bieu:28321000#1", "text": "- Natri sulphit"}
+{"id": "bieu:283220#1", "text": "- Sulphit khác"}
+{"id": "bieu:28322000#1", "text": "- Sulphit khác"}
+{"id": "bieu:283230#1", "text": "- Thiosulphat"}
+{"id": "bieu:28323000#1", "text": "- Thiosulphat"}
+{"id": "bieu:2833#1", "text": "Sulphat; phèn (alums); peroxosulphat (persulphat)"}
+{"id": "bieu:28331#1", "text": "- Natri sulphat:"}
+{"id": "bieu:283311#1", "text": "- - Dinatri sulphat"}
+{"id": "bieu:28331100#1", "text": "- - Dinatri sulphat"}
+{"id": "bieu:283319#1", "text": "- - Loại khác"}
+{"id": "bieu:28331900#1", "text": "- - Loại khác"}
+{"id": "bieu:28332#1", "text": "- Sulphat loại khác:"}
+{"id": "bieu:283321#1", "text": "- - Của magiê"}
+{"id": "bieu:28332100#1", "text": "- - Của magiê"}
+{"id": "bieu:283322#1", "text": "- - Của nhôm:"}
+{"id": "bieu:28332210#1", "text": "- - - Loại thương phẩm (SEN)"}
+{"id": "bieu:28332290#1", "text": "- - - Loại khác"}
+{"id": "bieu:283324#1", "text": "- - Của niken"}
+{"id": "bieu:28332400#1", "text": "- - Của niken"}
+{"id": "bieu:283325#1", "text": "- - Của đồng"}
+{"id": "bieu:28332500#1", "text": "- - Của đồng"}
+{"id": "bieu:283327#1", "text": "- - Của bari"}
+{"id": "bieu:28332700#1", "text": "- - Của bari"}
+{"id": "bieu:283329#1", "text": "- - Loại khác:"}
+{"id": "bieu:28332920#1", "text": "- - - Chì sulphat tribasic"}
+{"id": "bieu:28332930#1", "text": "- - - Của crôm"}
+{"id": "bieu:28332940#1", "text": "- - - Của kẽm"}
+{"id": "bieu:28332990#1", "text": "- - - Loại khác"}
+{"id": "bieu:283330#1", "text": "- Phèn"}
+{"id": "bieu:28333000#1", "text": "- Phèn"}
+{"id": "bieu:283340#1", "text": "- Peroxosulphat (persulphat)"}
+{"id": "bieu:28334000#1", "text": "- Peroxosulphat (persulphat)"}
+{"id": "bieu:2834#1", "text": "Nitrit; nitrat"}
+{"id": "bieu:283410#1", "text": "- Nitrit"}
+{"id": "bieu:28341000#1", "text": "- Nitrit"}
+{"id": "bieu:28342#1", "text": "- Nitrat:"}
+{"id": "bieu:283421#1", "text": "- - Của kali"}
+{"id": "bieu:28342100#1", "text": "- - Của kali"}
+{"id": "bieu:283429#1", "text": "- - Loại khác:"}
+{"id": "bieu:28342910#1", "text": "- - - Của bismut"}
+{"id": "bieu:28342990#1", "text": "- - - Loại khác"}
+{"id": "bieu:2835#1", "text": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:283510#1", "text": "- Phosphinat (hypophosphit) và phosphonat (phosphit)"}
+{"id": "bieu:28351000#1", "text": "- Phosphinat (hypophosphit) và phosphonat (phosphit)"}
+{"id": "bieu:28352#1", "text": "- Phosphat:"}
+{"id": "bieu:283522#1", "text": "- - Của mono- hoặc dinatri"}
+{"id": "bieu:28352200#1", "text": "- - Của mono- hoặc dinatri"}
+{"id": "bieu:283524#1", "text": "- - Của kali"}
+{"id": "bieu:28352400#1", "text": "- - Của kali"}
+{"id": "bieu:283525#1", "text": "- - Canxi hydroorthophosphat (“dicanxi phosphat”):"}
+{"id": "bieu:28352510#1", "text": "- - - Loại dùng làm thức ăn chăn nuôi (SEN)"}
+{"id": "bieu:28352590#1", "text": "- - - Loại khác"}
+{"id": "bieu:283526#1", "text": "- - Các phosphat khác của canxi"}
+{"id": "bieu:28352600#1", "text": "- - Các phosphat khác của canxi"}
+{"id": "bieu:283529#1", "text": "- - Loại khác:"}
+{"id": "bieu:28352910#1", "text": "- - - Của trinatri"}
+{"id": "bieu:28352990#1", "text": "- - - Loại khác"}
+{"id": "bieu:28353#1", "text": "- Polyphosphat:"}
+{"id": "bieu:283531#1", "text": "- - Natri triphosphat (natri tripolyphosphat):"}
+{"id": "bieu:28353110#1", "text": "- - - Loại dùng cho thực phẩm (SEN)"}
+{"id": "bieu:28353190#1", "text": "- - - Loại khác"}
+{"id": "bieu:283539#1", "text": "- - Loại khác:"}
+{"id": "bieu:28353910#1", "text": "- - - Tetranatri pyrophosphat"}
+{"id": "bieu:28353990#1", "text": "- - - Loại khác"}
+{"id": "bieu:2836#1", "text": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat"}
+{"id": "bieu:283620#1", "text": "- Dinatri carbonat"}
+{"id": "bieu:28362000#1", "text": "- Dinatri carbonat"}
+{"id": "bieu:283630#1", "text": "- Natri hydrocarbonat (natri bicarbonat)"}
+{"id": "bieu:28363000#1", "text": "- Natri hydrocarbonat (natri bicarbonat)"}
+{"id": "bieu:283640#1", "text": "- Kali carbonat"}
+{"id": "bieu:28364000#1", "text": "- Kali carbonat"}
+{"id": "bieu:283650#1", "text": "- Canxi carbonat:"}
+{"id": "bieu:28365010#1", "text": "- - Loại dùng cho thực phẩm hoặc dược phẩm (SEN)"}
+{"id": "bieu:28365090#1", "text": "- - Loại khác"}
+{"id": "bieu:283660#1", "text": "- Bari carbonat"}
+{"id": "bieu:28366000#1", "text": "- Bari carbonat"}
+{"id": "bieu:28369#1", "text": "- Loại khác:"}
+{"id": "bieu:283691#1", "text": "- - Liti carbonat"}
+{"id": "bieu:28369100#1", "text": "- - Liti carbonat"}
+{"id": "bieu:283692#1", "text": "- - Stronti carbonat"}
+{"id": "bieu:28369200#1", "text": "- - Stronti carbonat"}
+{"id": "bieu:283699#1", "text": "- - Loại khác:"}
+{"id": "bieu:28369910#1", "text": "- - - Amoni carbonat thương phẩm"}
+{"id": "bieu:28369920#1", "text": "- - - Chì carbonat"}
+{"id": "bieu:28369990#1", "text": "- - - Loại khác"}
+{"id": "bieu:2837#1", "text": "Xyanua, xyanua oxit và xyanua phức"}
+{"id": "bieu:28371#1", "text": "- Xyanua và xyanua oxit:"}
+{"id": "bieu:283711#1", "text": "- - Của natri"}
+{"id": "bieu:28371100#1", "text": "- - Của natri"}
+{"id": "bieu:283719#1", "text": "- - Loại khác"}
+{"id": "bieu:28371900#1", "text": "- - Loại khác"}
+{"id": "bieu:283720#1", "text": "- Xyanua phức"}
+{"id": "bieu:28372000#1", "text": "- Xyanua phức"}
+{"id": "bieu:2839#1", "text": "Silicat; silicat kim loại kiềm thương phẩm"}
+{"id": "bieu:28391#1", "text": "- Của natri:"}
+{"id": "bieu:283911#1", "text": "- - Natri metasilicat"}
+{"id": "bieu:28391100#1", "text": "- - Natri metasilicat"}
+{"id": "bieu:283919#1", "text": "- - Loại khác:"}
+{"id": "bieu:28391920#1", "text": "- - - Natri orthosilicat; natri pyrosilicat"}
+{"id": "bieu:28391990#1", "text": "- - - Loại khác"}
+{"id": "bieu:283990#1", "text": "- Loại khác"}
+{"id": "bieu:28399000#1", "text": "- Loại khác"}
+{"id": "bieu:2840#1", "text": "Borat; peroxoborat (perborat)"}
+{"id": "bieu:28401#1", "text": "- Dinatri tetraborat (borat tinh chế - hàn the):"}
+{"id": "bieu:284011#1", "text": "- - Dạng khan"}
+{"id": "bieu:28401100#1", "text": "- - Dạng khan"}
+{"id": "bieu:284019#1", "text": "- - Loại khác"}
+{"id": "bieu:28401900#1", "text": "- - Loại khác"}
+{"id": "bieu:284020#1", "text": "- Borat khác"}
+{"id": "bieu:28402000#1", "text": "- Borat khác"}
+{"id": "bieu:284030#1", "text": "- Peroxoborat (perborat)"}
+{"id": "bieu:28403000#1", "text": "- Peroxoborat (perborat)"}
+{"id": "bieu:2841#1", "text": "Muối của axit oxometalic hoặc axit peroxometalic"}
+{"id": "bieu:284130#1", "text": "- Natri dicromat"}
+{"id": "bieu:28413000#1", "text": "- Natri dicromat"}
+{"id": "bieu:284150#1", "text": "- Cromat và dicromat khác; peroxocromat"}
+{"id": "bieu:28415000#1", "text": "- Cromat và dicromat khác; peroxocromat"}
+{"id": "bieu:28416#1", "text": "- Manganit, manganat và permanganat:"}
+{"id": "bieu:284161#1", "text": "- - Kali permanganat"}
+{"id": "bieu:28416100#1", "text": "- - Kali permanganat"}
+{"id": "bieu:284169#1", "text": "- - Loại khác"}
+{"id": "bieu:28416900#1", "text": "- - Loại khác"}
+{"id": "bieu:284170#1", "text": "- Molipdat"}
+{"id": "bieu:28417000#1", "text": "- Molipdat"}
+{"id": "bieu:284180#1", "text": "- Vonframat"}
+{"id": "bieu:28418000#1", "text": "- Vonframat"}
+{"id": "bieu:284190#1", "text": "- Loại khác"}
+{"id": "bieu:28419000#1", "text": "- Loại khác"}
+{"id": "bieu:2842#1", "text": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit"}
+{"id": "bieu:284210#1", "text": "- Silicat kép hoặc phức, kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:28421000#1", "text": "- Silicat kép hoặc phức, kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:284290#1", "text": "- Loại khác:"}
+{"id": "bieu:28429010#1", "text": "- - Natri arsenit"}
+{"id": "bieu:28429020#1", "text": "- - Muối của đồng hoặc crom"}
+{"id": "bieu:28429030#1", "text": "- - Fulminat, xyanat và thioxyanat khác"}
+{"id": "bieu:28429090#1", "text": "- - Loại khác"}
+{"id": "bieu:2843#1", "text": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý"}
+{"id": "bieu:284310#1", "text": "- Kim loại quý dạng keo"}
+{"id": "bieu:28431000#1", "text": "- Kim loại quý dạng keo"}
+{"id": "bieu:28432#1", "text": "- Hợp chất bạc:"}
+{"id": "bieu:284321#1", "text": "- - Nitrat bạc"}
+{"id": "bieu:28432100#1", "text": "- - Nitrat bạc"}
+{"id": "bieu:284329#1", "text": "- - Loại khác"}
+{"id": "bieu:28432900#1", "text": "- - Loại khác"}
+{"id": "bieu:284330#1", "text": "- Hợp chất vàng"}
+{"id": "bieu:28433000#1", "text": "- Hợp chất vàng"}
+{"id": "bieu:284390#1", "text": "- Hợp chất khác; hỗn hống"}
+{"id": "bieu:28439000#1", "text": "- Hợp chất khác; hỗn hống"}
+{"id": "bieu:2844#1", "text": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên"}
+{"id": "bieu:284410#1", "text": "- Urani tự nhiên và các hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), sản phẩm gốm và hỗn hợp có chứa urani tự nhiên hoặc các hợp chất urani tự nhiên:"}
+{"id": "bieu:28441010#1", "text": "- - Urani tự nhiên và các hợp chất của nó"}
+{"id": "bieu:28441090#1", "text": "- - Loại khác"}
+{"id": "bieu:284420#1", "text": "- Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa urani đã được làm giàu thành U 235, plutoni hoặc hợp chất của các sản phẩm này:"}
+{"id": "bieu:28442010#1", "text": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó"}
+{"id": "bieu:28442090#1", "text": "- - Loại khác"}
+{"id": "bieu:284430#1", "text": "- Urani đã được làm nghèo thành U 235 và các hợp chất của nó; thori và các hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), sản phẩm gốm kim loại và các hỗn hợp chứa urani đã được làm nghèo thành U 235, thori hoặc các hợp chất của các sản phẩm trên:"}
+{"id": "bieu:28443010#1", "text": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; thori và hợp chất của nó"}
+{"id": "bieu:28443090#1", "text": "- - Loại khác"}
+{"id": "bieu:28444#1", "text": "- Nguyên tố phóng xạ và đồng vị phóng xạ và các hợp chất trừ loại thuộc phân nhóm 2844.10, 2844.20 hoặc 2844.30; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa các nguyên tố, đồng vị hoặc các hợp chất trên; chất thải phóng xạ:"}
+{"id": "bieu:284441#1", "text": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó"}
+{"id": "bieu:28444100#1", "text": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó"}
+{"id": "bieu:284442#1", "text": "- - Actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni- 209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất của chúng; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa các nguyên tố hoặc các hợp chất này"}
+{"id": "bieu:28444200#1", "text": "- - Actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni- 209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất của chúng; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa các nguyên tố hoặc các hợp chất này"}
+{"id": "bieu:284443#1", "text": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này"}
+{"id": "bieu:28444300#1", "text": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này"}
+{"id": "bieu:284444#1", "text": "- - Phế liệu phóng xạ"}
+{"id": "bieu:28444400#1", "text": "- - Phế liệu phóng xạ"}
+{"id": "bieu:284450#1", "text": "- Hộp (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân"}
+{"id": "bieu:28445000#1", "text": "- Hộp (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân"}
+{"id": "bieu:2845#1", "text": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:284510#1", "text": "- Nước nặng (deuterium oxide)"}
+{"id": "bieu:28451000#1", "text": "- Nước nặng (deuterium oxide)"}
+{"id": "bieu:284520#1", "text": "- Bo được làm giàu bo-10 và các hợp chất của nó"}
+{"id": "bieu:28452000#1", "text": "- Bo được làm giàu bo-10 và các hợp chất của nó"}
+{"id": "bieu:284530#1", "text": "- Liti được làm giàu liti-6 và các hợp chất của nó"}
+{"id": "bieu:28453000#1", "text": "- Liti được làm giàu liti-6 và các hợp chất của nó"}
+{"id": "bieu:284540#1", "text": "- Heli-3"}
+{"id": "bieu:28454000#1", "text": "- Heli-3"}
+{"id": "bieu:284590#1", "text": "- Loại khác"}
+{"id": "bieu:28459000#1", "text": "- Loại khác"}
+{"id": "bieu:2846#1", "text": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này"}
+{"id": "bieu:284610#1", "text": "- Hợp chất xeri"}
+{"id": "bieu:28461000#1", "text": "- Hợp chất xeri"}
+{"id": "bieu:284690#1", "text": "- Loại khác"}
+{"id": "bieu:28469000#1", "text": "- Loại khác"}
+{"id": "bieu:2847#1", "text": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure."}
+{"id": "bieu:284700#1", "text": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure."}
+{"id": "bieu:28470010#1", "text": "- Dạng lỏng"}
+{"id": "bieu:28470090#1", "text": "- Loại khác"}
+{"id": "bieu:2849#1", "text": "Carbua, đã hoặc chưa xác định về mặt hóa học"}
+{"id": "bieu:284910#1", "text": "- Của canxi"}
+{"id": "bieu:28491000#1", "text": "- Của canxi"}
+{"id": "bieu:284920#1", "text": "- Của silic"}
+{"id": "bieu:28492000#1", "text": "- Của silic"}
+{"id": "bieu:284990#1", "text": "- Loại khác"}
+{"id": "bieu:28499000#1", "text": "- Loại khác"}
+{"id": "bieu:2850#1", "text": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"}
+{"id": "bieu:285000#1", "text": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"}
+{"id": "bieu:28500000#1", "text": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"}
+{"id": "bieu:2852#1", "text": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống"}
+{"id": "bieu:285210#1", "text": "- Được xác định về mặt hóa học:"}
+{"id": "bieu:28521010#1", "text": "- - Thủy ngân sulphat"}
+{"id": "bieu:28521020#1", "text": "- - Các hợp chất của thủy ngân được dùng như chất phát quang"}
+{"id": "bieu:28521090#1", "text": "- - Loại khác"}
+{"id": "bieu:285290#1", "text": "- Loại khác:"}
+{"id": "bieu:28529010#1", "text": "- - Thủy ngân tanat"}
+{"id": "bieu:28529020#1", "text": "- - Thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân"}
+{"id": "bieu:28529090#1", "text": "- - Loại khác"}
+{"id": "bieu:2853#1", "text": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý"}
+{"id": "bieu:285310#1", "text": "- Cyanogen chloride (chlorcyan)"}
+{"id": "bieu:28531000#1", "text": "- Cyanogen chloride (chlorcyan)"}
+{"id": "bieu:285390#1", "text": "- Loại khác:"}
+{"id": "bieu:28539010#1", "text": "- - Nước khử khoáng"}
+{"id": "bieu:28539090#1", "text": "- - Loại khác"}
